@@ -1,8 +1,8 @@
 ### Hola, soy Lucas Herdegen
 
-**Estudiante de Ingeniería en Sistemas (UTN-FRBA) & Desarrollador .NET**
+**Estudiante de Ingeniería en Sistemas (UTN-FRBA) & Desarrollador .NET + React**
 
-Actualmente estoy profundizando en arquitectura de software y expandiendo mis habilidades hacia el Frontend con React. Me gusta construir APIs robustas, escalables y seguras.
+Actualmente estoy profundizando en arquitectura de software y expandiendo mis habilidades en el Frontend con React. Me gusta construir APIs robustas, escalables y seguras.
 
 ---
 
@@ -14,10 +14,14 @@ Actualmente estoy profundizando en arquitectura de software y expandiendo mis ha
 ![SQL Server](https://img.shields.io/badge/SQL%20Server-CC2927?style=for-the-badge&logo=microsoft-sql-server&logoColor=white)
 ![EF Core](https://img.shields.io/badge/Entity%20Framework-512BD4?style=for-the-badge&logo=.net&logoColor=white)
 
+**Frontend**
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
+![JavaScript](https://shields.io/badge/JavaScript-F7DF1E?logo=JavaScript&logoColor=000&style=flat-square)
+
 **Herramientas:**
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
 
 **Aprendiendo actualmente:**
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
