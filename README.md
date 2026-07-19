@@ -1,10 +1,10 @@
 ### Hola, soy Lucas Herdegen 👋
 
-**Estudiante de Ingeniería en Sistemas (UTN-FRBA) | Desarrollador .NET & React**
+**Estudiante de Ingeniería en Sistemas (UTN-FRBA) | Desarrollador Fullstack**
 
-Soy un apasionado por la arquitectura de software y el código limpio. Actualmente curso el 3er año de ingeniería y me especializo en construir soluciones **Full Stack** escalables, con un backend robusto en **.NET** y un frontend moderno en **React**.
+Soy un apasionado por la arquitectura de software y el código limpio. Actualmente curso el 3er año de ingeniería y me especializo en construir soluciones **Full Stack** escalables, con un backend robusto en **.NET / Java** y un frontend moderno en **React**.
 
-Me enfoco en las buenas prácticas: Clean Architecture, Patrones de Diseño (Repository, Unit of Work) y principios SOLID.
+Me enfoco en las buenas prácticas: Clean Architecture, Patrones de Diseño y principios SOLID.
 
 ---
 
@@ -33,7 +33,7 @@ Me enfoco en las buenas prácticas: Clean Architecture, Patrones de Diseño (Rep
 
 ### Aprendizaje actual
 Actualmente estoy profundizando en:
-* ⚛️ **Estado Asíncrono en React:** Dominando TanStack Query y Optimistic UI.
+* ⚛️ **Diseño de Sistemas de Informacion:** Pensar con un nivel de abstraccion superior para modelar el dominio de forma segura y extensible.
 * 🧪 **Testing Automatizado:** Implementando Unit Testing con xUnit y Moq para asegurar la calidad del código.
 * 🐳 **DevOps:** Dockerización de aplicaciones y pipelines CI/CD.
 
